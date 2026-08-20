@@ -1,0 +1,6 @@
+RESUMO - Controle de Versao - Metodos Ageis
+Git = programa no seu PC que guarda o historico
+GitHub = site que guarda seu codigo na nuvem
+Comandos: init, add, commit, push, clone
+Branch = versao paralela pra testar sem quebrar o principal
+Initial commit = primeiro salvamento do projeto
